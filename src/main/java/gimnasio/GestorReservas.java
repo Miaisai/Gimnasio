@@ -21,7 +21,7 @@ public class GestorReservas {
     public boolean reservar(Socio socio) {
         boolean reservada = clase.inscribir(socio);
         if (reservada) {
-            notificador.avisar(socio, "Plaza confirmada en " + clase.getNombre());
+            notificador.avisar(socio, "La plaza esta confirmada en " + clase.getNombre());
         }
         return reservada;
     }

@@ -46,7 +46,9 @@ public class ClaseDirigida {
         inscritos.add(socio);
         return true;
     }
-
+/*
+* Cancela una inscripcion
+* */
     public boolean cancelar(Socio socio) {
         return inscritos.remove(socio);
     }
