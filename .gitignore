@@ -1,0 +1,6 @@
+# Lo que genera la compilación
+target/
+*.class
+# Configuración personal del entorno
+.idea/
+*.iml

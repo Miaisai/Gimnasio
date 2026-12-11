@@ -1,0 +1,8 @@
+Esta carpeta es donde van las pruebas del paquete gimnasio.
+
+En clase crearemos aqui ClaseDirigidaTest.java.
+
+Puedes borrar este archivo.
+
+
+ÑO, ño se borra.
